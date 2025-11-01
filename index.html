@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews Firebase</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+</head>
+<body>
+
+  <h1>Scrie un review</h1>
+
+  <input type="text" id="userName" placeholder="Numele tău"><br>
+  <textarea id="reviewText" placeholder="Scrie review-ul aici..." rows="4"></textarea><br>
+  <button id="submitBtn">Trimite review</button>
+
+  <h2>Review-uri:</h2>
+  <div id="reviewsList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
